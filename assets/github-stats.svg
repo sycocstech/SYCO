@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150" role="img" aria-label="SYCO GitHub profile">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ff1f3d" opacity=".08"/></pattern></defs>
+<rect x="1" y="1" width="558" height="148" rx="10" fill="#0d0306" stroke="#ff1f3d" stroke-width="2"/>
+<rect x="2" y="2" width="556" height="146" rx="10" fill="url(#grid)"/>
+<circle cx="63" cy="74" r="34" fill="#2a060c" stroke="#ff1f3d" stroke-width="2"/>
+<path d="M47 91v-9c-10-2-14-8-14-18 0-5 2-9 5-12-1-4-1-8 1-12 5 0 10 3 13 5 7-2 15-2 22 0 4-3 9-5 13-5 2 4 2 8 1 12 3 3 5 7 5 12 0 10-4 16-14 18v9" fill="none" stroke="#ff5a6e" stroke-width="2" stroke-linejoin="round"/>
+<text x="116" y="54" fill="#ff5a6e" font-family="monospace" font-size="14">GITHUB / PROFILE</text>
+<text x="116" y="84" fill="#fff" font-family="monospace" font-size="25" font-weight="bold">SYCO</text>
+<text x="116" y="110" fill="#ff5a6e" font-family="monospace" font-size="13">OPEN PROFILE →</text>
+</svg>
