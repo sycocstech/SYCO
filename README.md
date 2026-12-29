@@ -11,8 +11,8 @@
 <img src="assets/h-about.svg" alt="about" width="360">
 
 - 🔐 I am studying **cyber security** and Linux.
-- 🎯 Current focus: `add your focus here`
-- 📚 Learning: `add courses or certifications`
+- 🎯 Current focus: CYBER SECURITY AND NETWORKING 
+- 📚 Learning: NETWORKING, BUG BOUNTY,SOC ANALYST AND OSINT.
 - 🤝 Open to: `collaboration, internships or jobs`
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -48,13 +48,13 @@
 
 | Project | What it does | Link |
 |---|---|---|
-| Project One | Add a short description | [Open](https://github.com/YOUR_USERNAME/REPO_1) |
+| Project One | Add a short description | [Open](https://github.com/sycothecybercell-art/REPO_1) |
 | Project Two | Add a short description | [Open](https://github.com/YOUR_USERNAME/REPO_2) |
 | Project Three | Add a short description | [Open](https://github.com/YOUR_USERNAME/REPO_3) |
 
 ### GitHub stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=0d0306&title_color=ff1f3d&text_color=ffffff&icon_color=ff1f3d&border_color=ff1f3d)
+![Stats](https://github-readme-stats.vercel.app/api?username=sycothecybercell-art&show_icons=true&bg_color=0d0306&title_color=ff1f3d&text_color=ffffff&icon_color=ff1f3d&border_color=ff1f3d)
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -62,11 +62,12 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-b00020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-b00020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sycothecybercell-art)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-b00020?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-b00020?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![Website](https://img.shields.io/badge/Website-b00020?style=for-the-badge)](https://example.com)
+[![Email](https://img.shields.io/badge/Email-b00020?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sycothecybercell@gmail.com)
+## 📬 Connect with Me
 
+[![Instagram](https://img.shields.io/badge/Instagram-syco__csx-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syco_csx)
 <img src="assets/divider.svg" alt="" width="100%">
 
 *For education and authorized security testing only.*
