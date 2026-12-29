@@ -1,34 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      viewBox="0 0 900 220"
-     width="900" height="220"
-     role="img"
-     aria-labelledby="title desc">
-
-  <title id="title">SYCO</title>
-  <desc id="desc">BLACK HAT | BUG BOUNTY EXPERT | SOC ANALYST</desc>
+     width="900" height="220">
 
   <defs>
+
     <pattern id="grid" width="40" height="40"
              patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none"
-            stroke="#ff1f3d" stroke-opacity=".08"/>
+      <path d="M40 0H0V40"
+            fill="none"
+            stroke="#ff1f3d"
+            stroke-opacity=".08"/>
     </pattern>
 
+    <filter id="glow" x="-50%" y="-50%"
+            width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"
+                      result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
     <clipPath id="frame">
-      <rect x="2" y="2" width="896" height="216" rx="10"/>
+      <rect x="2" y="2"
+            width="896" height="216"
+            rx="10"/>
     </clipPath>
+
+    <clipPath id="nameTyping">
+      <rect x="0" y="0" width="0" height="220">
+        <animate attributeName="width"
+                 values="0;116;116;0;0"
+                 keyTimes="0;0.12;0.80;0.92;1"
+                 dur="10s"
+                 repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="roleTyping">
+      <rect x="0" y="0" width="0" height="220">
+        <animate attributeName="width"
+                 values="0;0;570;570;0;0"
+                 keyTimes="0;0.12;0.48;0.80;0.96;1"
+                 dur="10s"
+                 repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
   </defs>
 
   <!-- Background -->
-  <rect x="1" y="1" width="898" height="218"
+  <rect x="1" y="1"
+        width="898" height="218"
         rx="10" fill="#0d0306"/>
 
+  <!-- Cyber grid -->
   <g clip-path="url(#frame)">
-    <rect width="900" height="220" fill="url(#grid)"/>
+    <rect width="900" height="220"
+          fill="url(#grid)"/>
 
-    <!-- Animated scanning line -->
-    <rect x="2" y="4" width="896" height="2"
-          fill="#ff1f3d" opacity=".6">
+    <!-- Scanning animation -->
+    <rect x="2" y="4"
+          width="896" height="2"
+          fill="#ff1f3d"
+          opacity=".6">
       <animate attributeName="y"
                values="4;214;4"
                dur="6s"
@@ -36,41 +72,93 @@
     </rect>
   </g>
 
-  <!-- Security shield -->
-  <path d="M110 40l60 22v45
-           c0 38-28 62-60 74
-           -32-12-60-36-60-74V62z"
-        fill="#2a060c"
-        stroke="#ff1f3d"
-        stroke-width="4"/>
+  <!-- Cyber shield -->
+  <g>
+    <animate attributeName="opacity"
+             values=".75;1;.75"
+             dur="2s"
+             repeatCount="indefinite"/>
 
-  <!-- Padlock -->
-  <rect x="88" y="102" width="44" height="36"
+    <path d="M110 40l60 22v45
+             c0 38-28 62-60 74
+             -32-12-60-36-60-74V62z"
+          fill="#2a060c"
+          stroke="#ff1f3d"
+          stroke-width="4"
+          filter="url(#glow)"/>
+  </g>
+
+  <!-- Security lock -->
+  <rect x="88" y="102"
+        width="44" height="36"
         rx="5" fill="#ff1f3d"/>
 
-  <path d="M96 102V88a14 14 0 0 1 28 0v14"
+  <path d="M96 102V88
+           a14 14 0 0 1 28 0v14"
         fill="none"
         stroke="#ff1f3d"
         stroke-width="6"/>
 
-  <!-- Profile name -->
-  <text x="210" y="105"
-        font-family="Consolas,Menlo,monospace"
-        font-size="46"
-        font-weight="bold"
-        fill="#ffffff">SYCO</text>
+  <!-- SYCO typing animation -->
+  <g transform="translate(210 0)"
+     clip-path="url(#nameTyping)">
 
-  <!-- Specialization -->
-  <text x="212" y="145"
-        font-family="Consolas,Menlo,monospace"
-        font-size="20"
-        fill="#ff5a6e">Cyber Security | Linux | Ethical Hacking</text>
+    <text x="0" y="105"
+          font-family="Consolas,Menlo,monospace"
+          font-size="46"
+          font-weight="bold"
+          fill="#ffffff">SYCO</text>
 
-  <!-- Outer border -->
-  <rect x="1" y="1" width="898" height="218"
+  </g>
+
+  <!-- Animated name cursor -->
+  <rect x="328" y="68"
+        width="3" height="40"
+        fill="#ff1f3d">
+
+    <animate attributeName="opacity"
+             values="1;0;1"
+             dur=".8s"
+             repeatCount="indefinite"/>
+
+  </rect>
+
+  <!-- Profession typing animation -->
+  <g transform="translate(212 0)"
+     clip-path="url(#roleTyping)">
+
+    <text x="0" y="145"
+          font-family="Consolas,Menlo,monospace"
+          font-size="20"
+          fill="#ff5a6e">BLACK HAT | BUG BOUNTY EXPERT | SOC ANALYST</text>
+
+  </g>
+
+  <!-- Terminal cursor -->
+  <rect x="758" y="128"
+        width="3" height="21"
+        fill="#ff1f3d">
+
+    <animate attributeName="opacity"
+             values="1;0;1"
+             dur=".8s"
+             repeatCount="indefinite"/>
+
+  </rect>
+
+  <!-- Animated outer border -->
+  <rect x="1" y="1"
+        width="898" height="218"
         rx="10"
         fill="none"
         stroke="#ff1f3d"
-        stroke-width="2"/>
+        stroke-width="2">
+
+    <animate attributeName="stroke-opacity"
+             values=".5;1;.5"
+             dur="3s"
+             repeatCount="indefinite"/>
+
+  </rect>
 
 </svg>
