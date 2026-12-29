@@ -1,1 +1,76 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 220' width='900' height='220' role='img' aria-label='SYCO, cyber security'><rect x='1' y='1' width='898' height='218' rx='10' fill='#0d0306' stroke='#ff1f3d' stroke-width='2'/><path d='M40 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M80 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M120 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M160 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M200 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M240 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M280 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M320 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M360 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M400 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M440 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M480 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M520 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M560 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M600 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M640 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M680 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M720 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M760 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M800 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M840 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M880 2V218' stroke='#ff1f3d' opacity='.08'/><path d='M110 40l60 22v45c0 38-28 62-60 74-32-12-60-36-60-74V62z' fill='#2a060c' stroke='#ff1f3d' stroke-width='4'/><rect x='88' y='102' width='44' height='36' rx='5' fill='#ff1f3d'/><path d='M96 102V88a14 14 0 0128 0v14' fill='none' stroke='#ff1f3d' stroke-width='6'/><text x='210' y='105' font-family='Consolas,Menlo,monospace' font-size='46' font-weight='bold' fill='#fff'>YOUR NAME</text><text x='212' y='145' font-family='Consolas,Menlo,monospace' font-size='20' fill='#ff5a6e'>Cyber Security | Linux | Ethical Hacking</text><rect x='2' y='4' width='896' height='2' fill='#ff1f3d' opacity='.6'><animate attributeName='y' values='4;214;4' dur='6s' repeatCount='indefinite'/></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 220"
+     width="900" height="220"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">SYCO</title>
+  <desc id="desc">Cyber Security, Linux and Ethical Hacking</desc>
+
+  <defs>
+    <pattern id="grid" width="40" height="40"
+             patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none"
+            stroke="#ff1f3d" stroke-opacity=".08"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect x="2" y="2" width="896" height="216" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="1" y="1" width="898" height="218"
+        rx="10" fill="#0d0306"/>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="220" fill="url(#grid)"/>
+
+    <!-- Animated scanning line -->
+    <rect x="2" y="4" width="896" height="2"
+          fill="#ff1f3d" opacity=".6">
+      <animate attributeName="y"
+               values="4;214;4"
+               dur="6s"
+               repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Security shield -->
+  <path d="M110 40l60 22v45
+           c0 38-28 62-60 74
+           -32-12-60-36-60-74V62z"
+        fill="#2a060c"
+        stroke="#ff1f3d"
+        stroke-width="4"/>
+
+  <!-- Padlock -->
+  <rect x="88" y="102" width="44" height="36"
+        rx="5" fill="#ff1f3d"/>
+
+  <path d="M96 102V88a14 14 0 0 1 28 0v14"
+        fill="none"
+        stroke="#ff1f3d"
+        stroke-width="6"/>
+
+  <!-- Profile name -->
+  <text x="210" y="105"
+        font-family="Consolas,Menlo,monospace"
+        font-size="46"
+        font-weight="bold"
+        fill="#ffffff">SYCO</text>
+
+  <!-- Specialization -->
+  <text x="212" y="145"
+        font-family="Consolas,Menlo,monospace"
+        font-size="20"
+        fill="#ff5a6e">Cyber Security | Linux | Ethical Hacking</text>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="898" height="218"
+        rx="10"
+        fill="none"
+        stroke="#ff1f3d"
+        stroke-width="2"/>
+
+</svg>
