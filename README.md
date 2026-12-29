@@ -52,9 +52,7 @@
 | Project Two | ------ | [Open](https://github.com/YOUR_USERNAME/REPO_2) |
 | Project Three | ------- | [Open](https://github.com/YOUR_USERNAME/REPO_3) |
 
-### GitHub stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=sycothecybercell-art&show_icons=true&bg_color=0d0306&title_color=ff1f3d&text_color=ffffff&icon_color=ff1f3d&border_color=ff1f3d)
+![Stats](https://github-stats-extended.vercel.app/api?username=sycothecybercell-art&show_icons=true&bg_color=0d0306&title_color=ff1f3d&text_color=ffffff&icon_color=ff1f3d&border_color=ff1f3d)
 
 <img src="assets/divider.svg" alt="" width="100%">
 
