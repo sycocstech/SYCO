@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Your Name, cyber security" width="100%">
+<img src="assets/banner.svg" alt="SYCO, cyber security" width="100%">
 
 <img src="assets/terminal.svg" alt="Terminal introduction" width="100%">
 
