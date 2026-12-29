@@ -48,9 +48,9 @@
 
 | Project | What it does | Link |
 |---|---|---|
-| Project One | Add a short description | [Open](https://github.com/sycothecybercell-art/REPO_1) |
-| Project Two | Add a short description | [Open](https://github.com/YOUR_USERNAME/REPO_2) |
-| Project Three | Add a short description | [Open](https://github.com/YOUR_USERNAME/REPO_3) |
+| Project One | ------ | [Open](https://github.com/sycothecybercell-art/REPO_1) |
+| Project Two | ------ | [Open](https://github.com/YOUR_USERNAME/REPO_2) |
+| Project Three | ------- | [Open](https://github.com/YOUR_USERNAME/REPO_3) |
 
 ### GitHub stats
 
