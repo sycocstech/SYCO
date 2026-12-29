@@ -68,6 +68,13 @@
 ## 📬 Connect with Me
 
 [![Instagram](https://img.shields.io/badge/Instagram-syco__csx-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syco_csx)
+
+## 📬 Connect with Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-syco__csx-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syco_csx)
+
+[![Telegram](https://img.shields.io/badge/Telegram-syco__csx-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/syco_csx)
+
 <img src="assets/divider.svg" alt="" width="100%">
 
 *For education and authorized security testing only.*
