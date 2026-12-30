@@ -12,7 +12,7 @@
 
 - 🔐 I am studying **cyber security** and Linux.
 - 🎯 Current focus: CYBER SECURITY AND NETWORKING 
-- 📚 Learning: NETWORKING, BUG BOUNTY,SOC ANALYST AND OSINT.
+- 📚 Learning: NETWORKING, PEN TESTING AND OSINT.
 - 🤝 Open to: `collaboration, internships or jobs`
 
 <img src="assets/divider.svg" alt="" width="100%">
