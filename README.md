@@ -60,7 +60,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-b00020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sycothecybercell-art)
+[![GitHub](https://img.shields.io/badge/GitHub-b00020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sycocstech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-b00020?style=for-the-badge)](https://www.linkedin.com/public-profile/settings/)
 [![Email](https://img.shields.io/badge/Email-b00020?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sycothecybercell@gmail.com)
 ## 📬 Connect with Me
